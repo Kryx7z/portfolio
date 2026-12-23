@@ -289,7 +289,7 @@ a:not(.widget):focus-visible::after {
   gap: 1rem;
 }
 
-a.project-card {
+.project-card {
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -368,6 +368,19 @@ a.project-card:hover {
   background-color: #1a1a1acc;
   border: 1px solid #fff6;
   border-radius: 6px;
+}
+
+/* Fondo de cada logo, para que se vea entero */
+.thumb-sortviewer {
+  background-color: #0082c9;
+}
+
+.thumb-sortviewer img {
+  object-fit: contain;
+}
+
+.thumb-carcer {
+  background-color: #08090b;
 }
 
 /* ── Webring box ── */
